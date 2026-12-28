@@ -23,7 +23,6 @@ function cleanup (txt) {
 fs.writeFileSync('index.html', cleanup(`
 <!DOCTYPE html>
 <html lang="en">
-<html>
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -50,7 +49,6 @@ fs.writeFileSync('index.html', cleanup(`
 fs.writeFileSync('debug.html', `
 <!DOCTYPE html>
 <html lang="en">
-<html>
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
